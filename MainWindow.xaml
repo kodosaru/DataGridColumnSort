@@ -3,23 +3,49 @@
     x:Class="DataGridColumnSort.MainWindow"
     xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-    xmlns:controls="using:CommunityToolkit.WinUI.UI.Controls"
-    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
     xmlns:local="using:DataGridColumnSort"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-    mc:Ignorable="d"
-    Title="DataGridColumnSort">
+    xmlns:controls="using:CommunityToolkit.WinUI.UI.Controls"
+    mc:Ignorable="d">
 
     <Grid>
-        <controls:DataGrid x:Name="MyDataGrid"
-                           AutoGenerateColumns="False"
-                           CanUserSortColumns="True"
-                           IsReadOnly="True"
-                           ItemsSource="{x:Bind SampleItems, Mode=OneWay}">
-            <controls:DataGrid.Columns>
-                <controls:DataGridTextColumn Header="Number" Binding="{Binding Number}" />
-                <controls:DataGridTextColumn Header="Description" Binding="{Binding Description}" />
-            </controls:DataGrid.Columns>
-        </controls:DataGrid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0" 
+                   Text="DataGrid Column Sort Demo" 
+                   FontSize="24" 
+                   FontWeight="Bold" 
+                   HorizontalAlignment="Center" 
+                   Margin="20"/>
+
+        <ScrollViewer Grid.Row="1" Margin="20">
+            <controls:DataGrid x:Name="MyDataGrid"
+                      ItemsSource="{x:Bind SampleData}"
+                      AutoGenerateColumns="False"
+                      CanUserSortColumns="True"
+                      CanUserResizeColumns="True"
+                      GridLinesVisibility="All"
+                      HeadersVisibility="Column"
+                      SelectionMode="Single"
+                      IsReadOnly="True"
+                      AlternatingRowBackground="LightGray">
+
+                <controls:DataGrid.Columns>
+                    <controls:DataGridTextColumn Header="ID" 
+                                        Binding="{Binding Id}"
+                                        CanUserSort="True"
+                                        Width="100"/>
+
+                    <controls:DataGridTextColumn Header="Name" 
+                                        Binding="{Binding Name}"
+                                        CanUserSort="True"
+                                        Width="*"/>
+                </controls:DataGrid.Columns>
+            </controls:DataGrid>
+        </ScrollViewer>
     </Grid>
 </Window>
