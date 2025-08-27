@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "DataGridColumnSort (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "DataGridColumnSort (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
