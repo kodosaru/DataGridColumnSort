@@ -7,9 +7,6 @@ C:\Users\DonJohnson\Documents\source\repos\DataGridColumnSort\obj\x64\Debug\net8
 C:\Users\DonJohnson\Documents\source\repos\DataGridColumnSort\obj\x64\Debug\net8.0-windows10.0.19041.0\win-x64\MainWindow.xaml
 C:\Users\DonJohnson\Documents\source\repos\DataGridColumnSort\obj\x64\Debug\net8.0-windows10.0.19041.0\win-x64\App.xbf
 C:\Users\DonJohnson\Documents\source\repos\DataGridColumnSort\obj\x64\Debug\net8.0-windows10.0.19041.0\win-x64\MainWindow.xbf
-C:\Users\DonJohnson\Documents\source\repos\DataGridColumnSort\obj\x64\Debug\net8.0-windows10.0.19041.0\win-x64\XamlTypeInfo.g.cs
-C:\Users\DonJohnson\Documents\source\repos\DataGridColumnSort\obj\x64\Debug\net8.0-windows10.0.19041.0\win-x64\XamlSaveStateFile.xml
-C:\Users\DonJohnson\Documents\source\repos\DataGridColumnSort\obj\x64\Debug\net8.0-windows10.0.19041.0\win-x64\DataGridColumnSort.GeneratedMSBuildEditorConfig.editorconfig
 C:\Users\DonJohnson\Documents\source\repos\DataGridColumnSort\bin\x64\Debug\net8.0-windows10.0.19041.0\win-x64\DataGridColumnSort.exe
 C:\Users\DonJohnson\Documents\source\repos\DataGridColumnSort\bin\x64\Debug\net8.0-windows10.0.19041.0\win-x64\App.xbf
 C:\Users\DonJohnson\Documents\source\repos\DataGridColumnSort\bin\x64\Debug\net8.0-windows10.0.19041.0\win-x64\MainWindow.xbf
@@ -234,6 +231,9 @@ C:\Users\DonJohnson\Documents\source\repos\DataGridColumnSort\bin\x64\Debug\net8
 C:\Users\DonJohnson\Documents\source\repos\DataGridColumnSort\bin\x64\Debug\net8.0-windows10.0.19041.0\win-x64\Microsoft.Windows.SDK.NET.dll
 C:\Users\DonJohnson\Documents\source\repos\DataGridColumnSort\bin\x64\Debug\net8.0-windows10.0.19041.0\win-x64\WinRT.Runtime.dll
 C:\Users\DonJohnson\Documents\source\repos\DataGridColumnSort\bin\x64\Debug\net8.0-windows10.0.19041.0\win-x64\Microsoft.Web.WebView2.Core.Projection.dll
+C:\Users\DonJohnson\Documents\source\repos\DataGridColumnSort\obj\x64\Debug\net8.0-windows10.0.19041.0\win-x64\XamlTypeInfo.g.cs
+C:\Users\DonJohnson\Documents\source\repos\DataGridColumnSort\obj\x64\Debug\net8.0-windows10.0.19041.0\win-x64\XamlSaveStateFile.xml
+C:\Users\DonJohnson\Documents\source\repos\DataGridColumnSort\obj\x64\Debug\net8.0-windows10.0.19041.0\win-x64\DataGridColumnSort.GeneratedMSBuildEditorConfig.editorconfig
 C:\Users\DonJohnson\Documents\source\repos\DataGridColumnSort\obj\x64\Debug\net8.0-windows10.0.19041.0\win-x64\DataGridColumnSort.AssemblyInfoInputs.cache
 C:\Users\DonJohnson\Documents\source\repos\DataGridColumnSort\obj\x64\Debug\net8.0-windows10.0.19041.0\win-x64\DataGridColumnSort.AssemblyInfo.cs
 C:\Users\DonJohnson\Documents\source\repos\DataGridColumnSort\obj\x64\Debug\net8.0-windows10.0.19041.0\win-x64\DataGridColumnSort.csproj.CoreCompileInputs.cache

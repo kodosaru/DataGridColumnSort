@@ -32,17 +32,20 @@
                       HeadersVisibility="Column"
                       SelectionMode="Single"
                       IsReadOnly="True"
-                      AlternatingRowBackground="LightGray">
+                      AlternatingRowBackground="LightGray"
+                      Sorting="MyDataGrid_Sorting">
 
                 <controls:DataGrid.Columns>
                     <controls:DataGridTextColumn Header="ID" 
                                         Binding="{Binding Id}"
                                         CanUserSort="True"
+                                        Tag="Id"
                                         Width="100"/>
 
                     <controls:DataGridTextColumn Header="Name" 
                                         Binding="{Binding Name}"
                                         CanUserSort="True"
+                                        Tag="Name"
                                         Width="*"/>
                 </controls:DataGrid.Columns>
             </controls:DataGrid>
